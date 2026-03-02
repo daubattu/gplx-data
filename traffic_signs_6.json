@@ -1,0 +1,52 @@
+[
+  {
+    "image": "signG11",
+    "name": "G.11: Vạch phân chia hai chiều xe chạy (vạch tim đường)",
+    "description": "Vạch phân chia hai chiều xe chạy (vạch tim đường), dạng vạch đơn, đứt nétÁp dụng: dùng để phân chia hai chiều xe chạy ngược chiều nhau ở những đoạn đường có từ 2 làn xe trở lên, không có dải phân cách giữa. Xe được phép cắt qua để sử dụng làn ngược chiều từ cả hai phía."
+  },
+  {
+    "image": "signG12",
+    "name": "G.12: Vạch phân chia hai chiều xe chạy (vạch tim đường)",
+    "description": "Vạch phân chia hai chiều xe chạy (vạch tim đường), dạng vạch đơn, nét liềnÁp dụng: dùng để phân chia hai chiều xe chạy cho đường có 2 hoặc 3 làn xe, không có dải phân cách giữa; xe không được lấn làn, không được đè lên vạch."
+  },
+  {
+    "image": "signG13",
+    "name": "G.13: Vạch phân chia hai chiều xe chạy (vạch tim đường)",
+    "description": "Vạch phân chia hai chiều xe chạy ngược chiều (vạch tim đường), dạng vạch đôi, nét liềnDùng để phân chia hai chiều xe chạy cho đường có từ 4 làn xe trở lên, không có dải phân cách giữa, xe không được lấn làn, không được đè lên vạch. - Trường hợp các đường có 2 hoặc 3 làn xe, dùng để nhấn mạnh sự nguy hiểm."
+  },
+  {
+    "image": "signG14",
+    "name": "G.14: Vạch phân chia hai chiều xe chạy (vạch tim đường)",
+    "description": "Vạch phân chia hai chiều xe chạy, dạng vạch đôi gồm một vạch nét liền, một vạch nét đứt"
+  },
+  {
+    "image": "signG15",
+    "name": "G.15: Vạch phân chia hai chiều xe chạy (vạch tim đường)",
+    "description": "Vạch xác định ranh giới làn đường có thể thay đổi hướng xe chạy"
+  },
+  {
+    "image": "signG21",
+    "name": "G.21: Vạch phân chia các làn xe cùng chiều (vạch tim đường)",
+    "description": "Vạch phân chia các làn xe cùng chiều, dạng vạch đơn, đứt nét"
+  },
+  {
+    "image": "signG22",
+    "name": "G.22: Vạch phân chia các làn xe cùng chiều (vạch tim đường)",
+    "description": "Vạch phân chia các làn xe cùng chiều, dạng vạch đơn, liền nét."
+  },
+  {
+    "image": "signG76",
+    "name": "G.76: Vạch chỉ dẫn sắp đến chỗ có bố trí vạch đi bộ qua đường",
+    "description": "Vạch chỉ dẫn sắp đến chỗ có bố trí vạch đi bộ qua đường"
+  },
+  {
+    "image": "signG78",
+    "name": "G.78: Vạch xác định khoảng cách xe trên đường",
+    "description": "Vạch xác định khoảng cách xe trên đường.Vạch 7.8 là vạch dùng để xác định khoảng cách trên đường, giúp cho lái xe biết cần phải giãn cách cự ly để đảm bảo an toàn với xe chạy phía trước. Vạch thường được sử dụng trên đường ôtô cao tốc."
+  },
+  {
+    "image": "signG92",
+    "name": "G.92: Vạch quy định vị trí dừng đỗ của phương tiện giao thông công cộng trên đường",
+    "description": "Vạch quy định vị trí dừng xe của các phương tiện vận tải hành khách công cộng trên đường như xe buýt, xe tắc xi ..."
+  }
+]

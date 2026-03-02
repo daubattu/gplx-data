@@ -1,0 +1,417 @@
+[
+  {
+    "image": "signW201a",
+    "name": "W.201a: Chỗ ngoặt nguy hiểm bên trái",
+    "description": "Biển báo sắp đến chỗ ngoặt nguy hiểm bên trái."
+  },
+  {
+    "image": "signW201b",
+    "name": "W.201b: Chỗ ngoặt nguy hiểm bên phải",
+    "description": "Biển báo sắp đến chỗ ngoặt nguy hiểm bên phải."
+  },
+  {
+    "image": "signW201c",
+    "name": "W.201c: Chỗ ngoặt nguy hiểm bên phải có nguy cơ lật",
+    "description": "Biển báo sắp đến chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái."
+  },
+  {
+    "image": "signW201d",
+    "name": "W.201d: Chỗ ngoặt nguy hiểm có nguy cơ lật bên trái",
+    "description": "Biển báo sắp đến chỗ ngoặt nguy hiểm có nguy cơ lật xe bên trái khi đường cong vòng bên phải."
+  },
+  {
+    "image": "signW202a",
+    "name": "W.202a: Nhiều chỗ ngoặt nguy hiểm liên tiếp",
+    "description": "Biển báo sắp đến đoạn đường ngoặt liên tiếp (có từ 3 đoạn cong ngược chiều nhau) rất nguy hiểm, người lái xe cần giảm tốc độ."
+  },
+  {
+    "image": "signW202b",
+    "name": "W.202b: Nhiều chỗ ngoặt nguy hiểm liên tiếp",
+    "description": "Biển báo sắp đến đoạn đường ngoặt liên tiếp (có từ 3 đoạn cong ngược chiều nhau) rất nguy hiểm, người lái xe cần giảm tốc độ."
+  },
+  {
+    "image": "signW203a",
+    "name": "W.203a: Đường bị hẹp cả hai bên",
+    "description": "Biển báo sắp đến chỗ một đoạn đường bị hẹp đột ngột."
+  },
+  {
+    "image": "signW203b",
+    "name": "W.203b: Đường bị hẹp bên trái",
+    "description": "Biển báo sắp đến chỗ một đoạn đường bị hẹp đột ngột."
+  },
+  {
+    "image": "signW203c",
+    "name": "W.203c: Đường bị hẹp bên phải",
+    "description": "Biển báo sắp đến chỗ một đoạn đường bị hẹp đột ngột."
+  },
+  {
+    "image": "signW204",
+    "name": "W.204: Đường hai chiều",
+    "description": "Biển báo hiệu sắp đến đoạn đường chỉ có một làn đường mà tạm thời (đường do sửa chữa hoặc có trở ngại ở một phía đường mà phải tổ chức đi lại cho phương tiện cả hai chiều trên phía đường còn lại) hay thường xuyên các chiều xe đi và về vẫn phải dùng chung. Khi qua đoạn đường này, lái xe cần thận trọng với xe phía chiều ngược lại."
+  },
+  {
+    "image": "signW205a",
+    "name": "W.205a: Nơi giao nhau của đường đồng cấp",
+    "description": "Biển báo hiệu sắp đến nơi giao nhau của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng."
+  },
+  {
+    "image": "signW205b",
+    "name": "W.205b: Nơi giao nhau của đường đồng cấp",
+    "description": "Biển báo hiệu sắp đến nơi giao nhau của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng."
+  },
+  {
+    "image": "signW205c",
+    "name": "W.205c: Nơi giao nhau của đường đồng cấp",
+    "description": "Biển báo hiệu sắp đến nơi giao nhau của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng."
+  },
+  {
+    "image": "signW205d",
+    "name": "W.205d: Nơi giao nhau của đường đồng cấp",
+    "description": "Biển báo hiệu sắp đến nơi giao nhau của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng."
+  },
+  {
+    "image": "signW205e",
+    "name": "W.205e: Nơi giao nhau của đường đồng cấp",
+    "description": "Biển báo hiệu sắp đến nơi giao nhau của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng."
+  },
+  {
+    "image": "signW206",
+    "name": "W.206: Giao nhau chạy theo vòng xuyến",
+    "description": "Biển báo hiệu nơi giao nhau có bố trí đảo an toàn ở giữa điểm giao, các loại xe qua điểm giao vòng trái phải đi vòng xuyến qua đảo an toàn."
+  },
+  {
+    "image": "signW207a",
+    "name": "W.207a: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207b",
+    "name": "W.207b: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207c",
+    "name": "W.207c: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207d",
+    "name": "W.207d: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207e",
+    "name": "W.207e: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207f",
+    "name": "W.207f: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207g",
+    "name": "W.207g: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207h",
+    "name": "W.207h: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207i",
+    "name": "W.207i: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207k",
+    "name": "W.207k: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW207l",
+    "name": "W.207l: Giao nhau với đường không ưu tiên",
+    "description": "Biển báo hiệu đường ưu tiên sắp đến nơi giao nhau với đường không ưu tiên."
+  },
+  {
+    "image": "signW208",
+    "name": "W.208: Giao nhau với đường ưu tiên",
+    "description": "Biển báo hiệu đường không đươc ưu tiên sắp đến nơi giao nhau với đường ưu tiên (biển được đặt trên đường không ưu tiên). Các xe đi trên đường có đặt biển này phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau, trừ các loại xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signW209",
+    "name": "W.209: Giao nhau có tín hiệu đèn",
+    "description": "Biển báo hiệu nơi giao nhau có sự điều khiển giao thông bằng tín hiệu đèn."
+  },
+  {
+    "image": "signW210",
+    "name": "W.210: Giao nhau với đường sắt có rào chắn",
+    "description": "Biển báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt có rào chắn kín hay nửa kín ở cả hai bên đường sắt và có nhân viên ngành đường sắt điều khiển giao thông."
+  },
+  {
+    "image": "signW211a",
+    "name": "W.211a: Giao nhau với đường sắt không có rào chắn",
+    "description": "Biển báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt hoặc đường bộ và đường sắt có từng đoạn đi chung với nhau không có rào chắn, không có người điều khiển giao thông."
+  },
+  {
+    "image": "signW211b",
+    "name": "W.211b: Giao nhau với đường tàu điện",
+    "description": "Biển báo hiệu sắp đến chỗ giao nhau cùng mức giữa đường bộ với đường tàu điện."
+  },
+  {
+    "image": "signW212",
+    "name": "W.212: Cầu hẹp",
+    "description": "Biển báo hiệu sắp đến cầu hẹp (loại cầu có chiều rộng lòng cầu nhỏ hơn hoặc bằng 4,5 m). Khi qua cầu này, lái xe phải đi chậm, quan sát, nhường nhau và dừng lại chờ ở hai đầu cầu."
+  },
+  {
+    "image": "signW213",
+    "name": "W.213: Cầu tạm",
+    "description": "Biển báo hiệu sắp đến cầu tạm (loại cầu được làm để sử dụng tạm thời cho xe qua lại). Khi gặp biển này lái xe cần thận trọng và lưu ý sau mỗi trận mưa lũ hoặc khi nước ngập nhất thiết không qua cầu."
+  },
+  {
+    "image": "signW214",
+    "name": "W.214: Cầu xoay-cầu cất",
+    "description": "Biển báo hiệu sắp đến cầu xoay, cầu cất (loại cầu trong từng thời gian có cắt giao thông đường bộ để cho tàu thuyền qua lại). Các phương tiện đi trên đường bộ phải chờ đợi."
+  },
+  {
+    "image": "signW215a",
+    "name": "W.215a: Kè, vực sâu phía trước",
+    "description": "Biển báo hiệu sắp đến những chỗ có kè, vực sâu hoặc bờ sông áp sát đường, lái xe cần đề phòng tình huống nguy hiểm vượt kè, tụt xuống vực sâu (thường xảy ra ở những chỗ nguy hiểm)."
+  },
+  {
+    "image": "signW215b",
+    "name": "W.215b: Kè, vực sâu bên đường phía bên phải",
+    "description": "Biển báo hiệu sắp đến những chỗ có kè, vực sâu hoặc bờ sông áp sát đường, lái xe cần đề phòng tình huống nguy hiểm vượt kè, tụt xuống vực sâu (thường xảy ra ở những chỗ nguy hiểm)."
+  },
+  {
+    "image": "signW215c",
+    "name": "W.215c: Kè, vực sâu bên đường phía bên trái",
+    "description": "Biển báo hiệu sắp đến những chỗ có kè, vực sâu hoặc bờ sông áp sát đường, lái xe cần đề phòng tình huống nguy hiểm vượt kè, tụt xuống vực sâu (thường xảy ra ở những chỗ nguy hiểm)."
+  },
+  {
+    "image": "signW216a",
+    "name": "W.216a: Đường ngầm",
+    "description": "Biển báo hiệu sắp đến chỗ có đường ngầm (đường tràn), đoạn đường vượt qua sông, suối, khe cạn mà nước có thể tràn qua thường xuyên hoặc khi có lũ."
+  },
+  {
+    "image": "signW216b",
+    "name": "W.216b: Đường ngầm có nguy cơ lũ quét",
+    "description": "Biển báo hiệu sắp đến chỗ có đường ngầm (đường tràn), đoạn đường vượt qua sông, suối, khe cạn thường xuyên có lũ quét."
+  },
+  {
+    "image": "signW217",
+    "name": "W.217: Bến phà",
+    "description": "Biển báo hiệu sắp đến bến phà. Người tham gia giao thông đường bộ phải tuân theo nội quy bến phà."
+  },
+  {
+    "image": "signW218",
+    "name": "W.218: Cửa chui",
+    "description": "Biển báo hiệu sắp đến chỗ đường có cổng chui, kiểu cổng tò vò chắn ngang như cổng đường hầm, cổng thành, cầu vượt đường bộ dạng cầu vòm..."
+  },
+  {
+    "image": "signW219",
+    "name": "W.219: Dốc xuống nguy hiểm",
+    "description": "Biển báo hiệu sắp đến chỗ dốc xuống nguy hiểm. Trị số ghi trong biển chỉ độ dốc thực tế tính bằng %."
+  },
+  {
+    "image": "signW220",
+    "name": "W.220: Dốc lên nguy hiểm",
+    "description": "Biển báo hiệu sắp đến chỗ dốc lên nguy hiểm. Trị số ghi trong biển chỉ độ dốc thực tế tính bằng %."
+  },
+  {
+    "image": "signW221a",
+    "name": "W.221a: Đường ổ gà, sống trâu",
+    "description": "Biển báo hiệu sắp đến chỗ có ổ gà, sống trâu trên đường."
+  },
+  {
+    "image": "signW221b",
+    "name": "W.221b: Đường có gồ giảm tốc",
+    "description": "Biển báo hiệu đoạn “Đường có gồ giảm tốc” để cảnh báo xe đi chậm trước khi qua những điểm có gồ giảm tốc phía trước hoặc những vị trí tiếp giáp với đầu cầu, cống bị lún, võng;"
+  },
+  {
+    "image": "signW222a",
+    "name": "W.222a: Đường trơn",
+    "description": "Biển báo hiệu sắp đến đoạn đường có thể xảy ra trơn trượt đặc biệt là khi thời tiết xấu, mưa phùn. Lái xe cần tránh hãm phanh, tăng ga, sang số đột ngột hoặc cho xe chạy với tốc độ cao."
+  },
+  {
+    "image": "signW222b",
+    "name": "W.222b: Lề đường nguy hiểm",
+    "description": "Biển báo hiệu sắp đến lề đường nguy hiểm."
+  },
+  {
+    "image": "signW223a",
+    "name": "W.223a: Vách núi nguy hiểm",
+    "description": "Biển báo hiệu sắp đến chỗ có vách núi nguy hiểm."
+  },
+  {
+    "image": "signW223b",
+    "name": "W.223b: Vách núi nguy hiểm",
+    "description": "Biển báo hiệu sắp đến chỗ có vách núi nguy hiểm."
+  },
+  {
+    "image": "signW224",
+    "name": "W.224: Đường người đi bộ cắt ngang",
+    "description": "Biển báo hiệu sắp đến phần đường ngang dành cho người đi bộ. Gặp biển này các lái xe phải nhường đường cho người đi bộ."
+  },
+  {
+    "image": "signW225",
+    "name": "W.225: Trẻ em",
+    "description": "Biển báo hiệu gần đến đoạn đường thường có trẻ em đi ngang qua hoặc tụ tập trên đường như ở vườn trẻ, trường học, câu lạc bộ đi ra. Chiều dài của đoạn đường này có thể được chỉ dẫn bằng biển phụ số 501 “Phạm vi tác dụng của biển” đặt bên dưới biển chính."
+  },
+  {
+    "image": "signW226",
+    "name": "W.226: Đường người đi xe đạp cắt ngang",
+    "description": "Biển báo hiệu gần đến chỗ thường có người đi xe đạp từ những đường nhỏ cắt ngang qua hoặc từ đường dành cho xe đạp đi nhập vào đường ô tô."
+  },
+  {
+    "image": "signW227",
+    "name": "W.227: Công trường",
+    "description": "Biển báo hiệu sắp đến công trường. Lái xe cần giảm tốc độ, chú ý quan sát và chấp hành các hiệu lệnh của người điều khiển giao thông ở công trường."
+  },
+  {
+    "image": "signW228a",
+    "name": "W.228a: Đá lở",
+    "description": "Biển báo hiệu sắp đến chỗ có đá lở. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn do đá rơi xuống đường."
+  },
+  {
+    "image": "signW228b",
+    "name": "W.228b: Đá lở",
+    "description": "Biển báo hiệu sắp đến chỗ có đá lở. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn do đá rơi xuống đường."
+  },
+  {
+    "image": "signW228c",
+    "name": "W.228c: Sỏi đá bắn lên",
+    "description": "Biển báo hiệu sắp đến chỗ có sỏi đá bắn lên. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn do sỏi đá bắn lên."
+  },
+  {
+    "image": "signW228d",
+    "name": "W.228d: Nền đường yếu",
+    "description": "Biển báo hiệu sắp đến chỗ có nền đường yếu. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn do nền đường yếu."
+  },
+  {
+    "image": "signW229",
+    "name": "W.229: Dải máy bay lên xuống",
+    "description": "Biển báo hiệu sắp đến chỗ có dải máy bay lên xuống."
+  },
+  {
+    "image": "signW230",
+    "name": "W.230: Gia súc",
+    "description": "Biển báo hiệu sắp đến chỗ có gia súc. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn do gia súc đi vào đường."
+  },
+  {
+    "image": "signW231",
+    "name": "W.231: Thú rừng vượt qua đường",
+    "description": "Biển báo hiệu sắp đến chỗ có thú rừng vượt qua đường."
+  },
+  {
+    "image": "signW232",
+    "name": "W.232: Gió ngang",
+    "description": "Biển báo hiệu sắp đến chỗ có gió ngang."
+  },
+  {
+    "image": "signW233",
+    "name": "W.233: Nguy hiểm khác",
+    "description": "Biển báo hiệu sắp đến chỗ có nguy hiểm khác."
+  },
+  {
+    "image": "signW234",
+    "name": "W.234: Giao nhau với đường hai chiều",
+    "description": "Biển báo hiệu trên đường một chiều sắp đến chỗ giao nhau với đường hai chiều."
+  },
+  {
+    "image": "signW235",
+    "name": "W.235: Đường đôi",
+    "description": "Biển báo hiệu sắp đến đoạn đường đôi (chiều đi và chiều về phân biệt rõ ràng bằng giải phân cách cứng)."
+  },
+  {
+    "image": "signW236",
+    "name": "W.236: Hết đường đôi",
+    "description": "Biển báo hiệu sắp kết thúc đoạn đường đôi (đoạn đường hết giải phân cách cứng)."
+  },
+  {
+    "image": "signW237",
+    "name": "W.237: Đường có độ vòng lớn",
+    "description": "Biển báo hiệu sắp đến chiếc cầu có độ vồng rất lớn ảnh hưởng tới tầm nhìn."
+  },
+  {
+    "image": "signW238",
+    "name": "W.238: Đường cao tốc phía trước",
+    "description": "Biển báo hiệu sắp đến đường cao tốc."
+  },
+  {
+    "image": "signW239",
+    "name": "W.239: Đường cáp điện ở phía trên",
+    "description": "Biển báo hiệu sắp đến chỗ có đường cáp điện ở phía trên."
+  },
+  {
+    "image": "signW240",
+    "name": "W.240: Đường hầm phía trước",
+    "description": "Biển báo hiệu sắp tới đường hầm (đường chạy hai chiều xe mà chiếu sáng lại không tốt)."
+  },
+  {
+    "image": "signW241",
+    "name": "W.241: Ùn tắc giao thông",
+    "description": "Biển báo hiệu sắp đến chỗ ùn tắc giao thông. Lái xe cần chú ý quan sát, giảm tốc độ và đề phòng tai nạn."
+  },
+  {
+    "image": "signW242a",
+    "name": "W.242a: Nơi đường sắt giao vuông góc với đường bộ",
+    "description": "Biển báo hiệu chỗ giao nhau chỉ có một đường sắt cắt ngang đường bộ."
+  },
+  {
+    "image": "signW242b",
+    "name": "W.242b: Nơi 2 đường sắt giao nhau với đường bộ",
+    "description": "Biển báo hiệu chỗ giao nhau có 2 đường sắt cắt ngang đường bộ."
+  },
+  {
+    "image": "signW243a",
+    "name": "W.243a: Nơi đường sắt giao không vuông góc với đường bộ",
+    "description": "Biển báo hiệu chỗ giao nhau không vuông góc với đường bộ. Đặt cách ray đường sắt gần nhất 50m."
+  },
+  {
+    "image": "signW243b",
+    "name": "W.243b: Nơi đường sắt giao không vuông góc với đường bộ",
+    "description": "Biển báo hiệu chỗ giao nhau không vuông góc với đường bộ. Đặt cách ray đường sắt gần nhất 100m."
+  },
+  {
+    "image": "signW243c",
+    "name": "W.243c: Nơi đường sắt giao không vuông góc với đường bộ",
+    "description": "Biển báo hiệu chỗ giao nhau không vuông góc với đường bộ. Đặt cách ray đường sắt gần nhất 150m."
+  },
+  {
+    "image": "signW244",
+    "name": "W.244: Đoạn đường hay xảy ra tai nạn",
+    "description": "Biển báo hiệu đoạn đường phía trước thường xảy ra tai nạn để lái xe cần đặc biệt chú ý."
+  },
+  {
+    "image": "signW245a",
+    "name": "W.245a: Đi chậm",
+    "description": "Biển báo hiệu chỗ đường phía trước có nguy cơ xảy ra tai nạn. Lái xe cần giảm tốc độ."
+  },
+  {
+    "image": "signW245b",
+    "name": "W.245b: Đi chậm",
+    "description": "Biển báo hiệu chỗ đường phía trước có nguy cơ xảy ra tai nạn. Lái xe cần giảm tốc độ."
+  },
+  {
+    "image": "signW246a",
+    "name": "W.246a: Chú ý chướng ngại vật: Vòng tránh sang hai bên",
+    "description": "Biển báo hiệu phía trước có chướng ngại vật. người lái xe cần giảm tốc độ đi vòng tránh sang hai bên."
+  },
+  {
+    "image": "signW246b",
+    "name": "W.246b: Chú ý chướng ngại vật: Vòng tránh sang bên trái",
+    "description": "Biển báo hiệu phía trước có chướng ngại vật. người lái xe cần giảm tốc độ đi vòng tránh sang bên trái."
+  },
+  {
+    "image": "signW246c",
+    "name": "W.246c: Chú ý chướng ngại vật: Vòng tránh sang bên phải",
+    "description": "Biển báo hiệu phía trước có chướng ngại vật. người lái xe cần giảm tốc độ đi vòng tránh sang bên phải."
+  },
+  {
+    "image": "signW247",
+    "name": "W.247: Chú ý xe đỗ",
+    "description": "Biển báo hiệu phía trước có xe đỗ. người lái xe cần chú ý quan sát và giảm tốc độ."
+  }
+]

@@ -1,0 +1,307 @@
+[
+  {
+    "image": "signP101",
+    "name": "P.101: Đường cấm",
+    "description": "Biển báo đường cấm tất cả các loại phương tiện tham gia giao thông đi lại cả hai hướng, trừ xe ưu tiên theo luật định."
+  },
+  {
+    "image": "signP102",
+    "name": "P.102: Cấm đi ngược chiều",
+    "description": "Biển báo đường cấm tất cả các loại phương tiện tham gia giao thông đi vào theo chiều đặt biển."
+  },
+  {
+    "image": "signP103a",
+    "name": "P.103a: Cấm ô tô",
+    "description": "Biển báo đường cấm tất cả các loại xe cơ giới kể cả mô tô 3 bánh có thùng đi qua, trừ xe mô tô 2 bánh, xe gắn máy (kể cả xe máy điện) và các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP103b",
+    "name": "P.103b: Cấm ô tô rẽ phải",
+    "description": "Biển báo đường cấm xe ô tô rẽ phải ( kể cả xe mô tô ba bánh), trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP103c",
+    "name": "P.103c: Cấm ô tô rẽ trái",
+    "description": "Biển báo đường cấm xe ô tô rẽ trái và cũng không được phép quay đầu xe, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP104",
+    "name": "P.104: Cấm mô tô",
+    "description": "Biển báo đường cấm tất cả các loại mô tô đi qua, trừ các loại xe mô tô được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP105",
+    "name": "P.105: Cấm ô tô và mô tô",
+    "description": "Biển báo đường cấm tất cả xe cơ giới và xe mô tô đi qua trừ xe gắn máy và xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP106a",
+    "name": "P.106a: Cấm ô tô tải",
+    "description": "Biển báo đường cấm tất cả các loại xe ô tô tải trừ các xe được ưu tiên theo Luật Giao thông đường bộ, hiệu lực cấm đối với cả máy kéo và xe máy chuyên dùng."
+  },
+  {
+    "image": "signP106b",
+    "name": "P.106b: Cấm ô tô tải theo trọng lượng",
+    "description": "Trọng lượng được tính theo tấn ghi trên biển"
+  },
+  {
+    "image": "signP106c",
+    "name": "P.106c: Cấm ô tô tải chở hàng nguy hiểm",
+    "description": "Biển báo P.106c đường cấm tất cả các loại xe ô tô tải chở hàng nguy hiểm."
+  },
+  {
+    "image": "signP107",
+    "name": "P.107: Cấm ô tô khách và ô tô tải",
+    "description": "Biển báo đường cấm xe ô tô khách và các loại xe ô tô tải, kể cả máy kéo và xe máy chuyên dùng đi qua, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP107a",
+    "name": "P.107a: Cấm ô tô khách",
+    "description": "Biển báo đường cấm ôtô chở khách đi qua trừ các xe ưu tiên theo quy định. Biển này không cấm xe buýt."
+  },
+  {
+    "image": "signP107b",
+    "name": "P.107b: Cấm xe taxi",
+    "description": "Biển báo đường cấm ôtô taxi đi lại. Trường hợp cấm xe ôtô taxi theo giờ thì đặt biển phụ ghi giờ cấm."
+  },
+  {
+    "image": "signP108",
+    "name": "P.108: Cấm ôtô kéo rơ moóc",
+    "description": "Biển báo đường cấm tất cả các loại xe cơ giới kéo theo rơ moóc kể cả xe mô tô, máy kéo, xe ô tô khách kéo theo rơ moóc đi qua, trừ loại xe ô tô sơ mi rơ moóc và các xe được ưu tiên theo Luật Giao thông đường bộ (có kéo theo rơ moóc)."
+  },
+  {
+    "image": "signP108a",
+    "name": "P.108a: Cấm xe sơ-mi rơ-moóc",
+    "description": "Biển báo đường cấm các loại xe sơ-mi-rơ-moóc và các xe kéo rơ- moóc trừ các xe được ưu tiên (có dạng xe sơ-mi-rơ-moóc hoặc có kéo theo rơ-moóc) theo quy định."
+  },
+  {
+    "image": "signP109",
+    "name": "P.109: Cấm máy kéo",
+    "description": "Biển báo đường cấm tất cả các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua."
+  },
+  {
+    "image": "signP110a",
+    "name": "P.110a: Cấm xe đạp",
+    "description": "Biển báo đường cấm xe đạp đi qua. Biển không có giá trị cấm những người dắt xe đạp."
+  },
+  {
+    "image": "signP110b",
+    "name": "P.110b: Cấm xe đạp thồ",
+    "description": "Biển báo đường cấm xe đạp thồ đi qua. Biển không có giá trị cấm người dắt loại xe này."
+  },
+  {
+    "image": "signP111a",
+    "name": "P.111a: Cấm xe gắn máy",
+    "description": "Biển báo đường cấm xe gắn máy đi qua. Biển không có giá trị cấm đối với xe đạp."
+  },
+  {
+    "image": "signP112",
+    "name": "P.112: Cấm người đi bộ",
+    "description": "Biển báo đường cấm người đi bộ qua lại."
+  },
+  {
+    "image": "signP113",
+    "name": "P.113: Cấm xe người kéo, đẩy",
+    "description": "Biển báo đường cấm xe người kéo đẩy đi qua. Biển không có giá trị cấm những xe nôi của trẻ em và phương tiện chuyên dùng để đi lại của những người khuyết tật."
+  },
+  {
+    "image": "signP114",
+    "name": "P.114: Cấm xe súc vật kéo",
+    "description": "Biển báo đường cấm súc vật vận tải hàng hóa hoặc hành khách dù kéo xe hay chở trên lưng đi qua."
+  },
+  {
+    "image": "signP115",
+    "name": "P.115: Hạn chế trọng lượng xe",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ kể cả các xe được ưu tiên theo Luật Giao thông đường bộ có trọng lượng toàn bộ (cả xe và hàng) vượt quá trị số ghi trên biển tính bằng tấn đi qua."
+  },
+  {
+    "image": "signP116",
+    "name": "P.116: Hạn chế trọng lượng trên trục xe",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ, kể cả các xe được ưu tiên theo Luật Giao thông đường bộ có trọng lượng toàn bộ (cả xe và hàng) phân bố trên một trục bất kỳ của xe vượt quá trị số ghi trên biển tính bằng tấn đi qua."
+  },
+  {
+    "image": "signP117",
+    "name": "P.117: Hạn chế chiều cao",
+    "description": "Biển có hiệu lực cấm các loại phương tiện giao thông đường bộ đi qua, kể cả các xe được ưu tiên theo Luật Giao thông đường bộ có chiều cao (tính đến điểm cao nhất cả xe và hàng hóa) vượt quá trị số ghi trên biển tính bằng mét đi qua."
+  },
+  {
+    "image": "signP118",
+    "name": "P.118: Hạn chế chiều ngang",
+    "description": "Biển có hiệu lực cấm các loại phương tiện giao thông đường bộ kể cả các xe được ưu tiên theo Luật Giao thông đường bộ có chiều ngang (cả xe và hàng hóa) vượt quá trị số ghi trên Biển tính bằng mét đi qua."
+  },
+  {
+    "image": "signP119",
+    "name": "P.119: Hạn chế chiều dài ô tô",
+    "description": "Biển báo đường cấm các loại xe (cơ giới và thô sơ), kể cả các xe được ưu tiên theo Luật Giao thông đường bộ, có độ dài toàn bộ (cả xe và hàng) vượt quá trị số ghi trên biển tính bằng mét đi qua."
+  },
+  {
+    "image": "signP120",
+    "name": "P.120: Hạn chế chiều dài ô tô kéo moóc",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ kéo theo rơ moóc kể cả ô tô sơ mi rơ moóc và các xe được ưu tiên theo Luật Giao thông đường bộ kéo theo rơ moóc có độ dài toàn bộ (cả xe, rơ moóc và hàng) vượt quá trị số ghi trên biển đi qua."
+  },
+  {
+    "image": "signP121",
+    "name": "P.121: Cự ly tối thiểu giữa hai xe",
+    "description": "Biển báo xe ô tô phải đi cách nhau một khoảng tối thiểu. Biển có hiệu lực cấm các xe ô tô không được đi cách nhau với cự ly nhỏ hơn trị số ghi trên biển tính bằng mét, kể cả các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP123a",
+    "name": "P.123a: Cấm rẽ trái",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ (xe cơ giới và xe thô sơ) rẽ trái, trừ các xe được ưu tiên theo Luật Giao thông đường bộ. Biển không có giá trị cấm quay đầu xe."
+  },
+  {
+    "image": "signP123b",
+    "name": "P.123b: Cấm rẽ phải",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ (xe cơ giới và xe thô sơ) rẽ phải, trừ các xe được ưu tiên theo Luật Giao thông đường bộ. Biển không có giá trị cấm quay đầu xe."
+  },
+  {
+    "image": "signP124a",
+    "name": "P.124a: Cấm quay đầu xe",
+    "description": "Biển báo đường cấm các loại phương tiện giao thông đường bộ quay đầu xe theo kiểu chữ U, trừ các xe được ưu tiên theo Luật Giao thông đường bộ. Biển không có giá trị cấm rẽ trái để sang hướng đường khác."
+  },
+  {
+    "image": "signP124b",
+    "name": "P.124b: Cấm ô tô quay đầu",
+    "description": "Biển báo đường cấm xe ô tô và xe mô tô 3 bánh quay đầu xe theo kiểu chữ U, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP124c",
+    "name": "P.124c: Cấm rẽ trái và quay đầu xe",
+    "description": "Biển báo cấm các loại xe rẽ trái đồng thời cấm quay đầu, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP124d",
+    "name": "P.124d: Cấm rẽ phải và quay đầu xe",
+    "description": "Biển báo cấm các loại xe rẽ phải đồng thời cấm quay đầu, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP124e",
+    "name": "P.124e: Cấm ô tô rẽ trái và quay xe",
+    "description": "Biển báo cấm xe ôtô rẽ trái và đồng thời cấm quay đầu phải, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP124f",
+    "name": "P.124f: Cấm ô tô rẽ phải và quay xe",
+    "description": "Biển báo cấm xe ôtô rẽ phải và đồng thời cấm quay đầu phải, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP125",
+    "name": "P.125: Cấm vượt",
+    "description": "Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau, kể cả các xe được ưu tiên theo Luật Giao thông đường bộ. được phép vượt xe mô tô 2 bánh, xe gắn máy.\u000bBiển hết hiệu lực cấm khi có biển số DP.133 “Hết cấm vượt” hoặc đến chỗ có biển số DP.135 “Hết tất cả các lệnh cấm” nếu đồng thời có nhiều biển cấm khác hết tác dụng."
+  },
+  {
+    "image": "signP126",
+    "name": "P.126: Cấm ôtô tải vượt",
+    "description": "Biển có hiệu lực cấm các loại ôtô tải có khối lượng chuyên chở (theo Giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông cơ giới đường bộ) lớn hơn 3.500 kg (3,5 tấn) kể cả các xe được ưu tiên theo quy định vượt xe cơ giới khác. được phép vượt xe máy 2 bánh, xe gắn máy. Biển không có giá trị cấm các loại xe cơ giới khác vượt nhau và vượt xe ô tô tải."
+  },
+  {
+    "image": "signP127",
+    "name": "P.127: Tốc độ tối đa cho phép",
+    "description": "Biển có hiệu lực cấm tất cả các loại xe cơ giới đường bộ chạy với tốc độ tối đa vượt quá trị số ghi trên Biển (tính bằng km/h), trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signP127a",
+    "name": "P.127a: Tốc độ tối đa cho phép về ban đêm",
+    "description": "Biển có hiệu lực cấm tất cả các loại xe cơ giới đường bộ chạy ban đêm với tốc độ tối đa vượt quá trị số ghi trên biển (tính bằng km/h), trừ một số trường hợp ưu tiên được quy định."
+  },
+  {
+    "image": "signP127b",
+    "name": "P.127b: Tốc độ tối đa trên từng làn đường",
+    "description": "Biển ghép tốc độ tối đa cho phép trên từng làn đường"
+  },
+  {
+    "image": "signP127c",
+    "name": "P.127c: Tốc độ tối đa phương tiện trên từng làn đường",
+    "description": "Biển ghép tốc độ tối đa cho phép theo phương tiện, trên từng làn đường"
+  },
+  {
+    "image": "signP127d",
+    "name": "P.127d: Biển hết hạn chế tốc độ tối đa",
+    "description": "Biển hết hạn chế tốc độ tối đa cho phép theo biển ghép"
+  },
+  {
+    "image": "signP128",
+    "name": "P.128: Cấm bóp còi",
+    "description": "Biển báo cấm các loại xe cơ giới sử dụng còi."
+  },
+  {
+    "image": "signP129",
+    "name": "P.129: Kiểm tra",
+    "description": "Biển báo nơi đặt trạm kiểm tra, các loại phương tiện vận tải qua đó phải dừng lại để làm thủ tục kiểm tra, kiểm soát theo quy định."
+  },
+  {
+    "image": "signP130",
+    "name": "P.130: Cấm dừng và đỗ xe",
+    "description": "Biển có hiệu lực cấm các loại xe cơ giới đường bộ dừng và đỗ lại ở phía đường có đặt biển,"
+  },
+  {
+    "image": "signP131a",
+    "name": "P.131a: Cấm đỗ xe",
+    "description": "Biển số 131a có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển vào bất kể ngày nào."
+  },
+  {
+    "image": "signP131b",
+    "name": "P.131b: Cấm đỗ xe ngày lẻ",
+    "description": "Biển có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển vào những ngày lẻ."
+  },
+  {
+    "image": "signP131c",
+    "name": "P.131c: Cấm đỗ xe ngày chẵn",
+    "description": "Biển có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển vào những ngày chẵn."
+  },
+  {
+    "image": "signP132",
+    "name": "P.132: Nhường cho xe ngược chiều qua đường hẹp",
+    "description": "Biển báo cho các loại phương tiện giao thông đường bộ (cơ giới và thô sơ), kể cả các xe được ưu tiên theo Luật Giao thông đường bộ đi theo chiều nhìn thấy biển phải nhường đường cho các loại xe cơ giới đi theo chiều ngược lại khi đi qua các đoạn đường và cầu hẹp."
+  },
+  {
+    "image": "signDP133",
+    "name": "DP.133: Hết cấm vượt",
+    "description": "Biển báo cho người lái xe biết hiệu lực của biển số P.125 “Cấm vượt” và biển số P.126 “Cấm ô tô tải vượt” hết tác dụng."
+  },
+  {
+    "image": "signDP134",
+    "name": "DP.134: Hết hạn chế tốc độ tối đa",
+    "description": "Biển báo cho người lái xe biết hiệu lực của biển số P.127 “Hạn chế tốc độ tối đa” hết tác dụng. Kể từ biển này, các xe được phép chạy với tốc độ tối đa đã quy định trong Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signDP135",
+    "name": "DP.135: Hết tất cả các lệnh cấm",
+    "description": "Biển báo cho người lái xe biết hiệu lực của biển số P.121 “Cự ly tối thiểu giữa hai xe” và các biển từ biển số P.125 đến P.131 (a, b, c) được đặt trước đó cùng hết tác dụng."
+  },
+  {
+    "image": "signP136",
+    "name": "P.136: Cấm đi thẳng",
+    "description": "Biển được đặt trước nơi đường giao nhau và có hiệu lực cấm tất cả các loại phương tiện giao thông đường bộ (cơ giới và thô sơ) đi thẳng ở nơi đường giao nhau."
+  },
+  {
+    "image": "signP137",
+    "name": "P.137: Cấm rẽ trái và rẽ phải",
+    "description": "Biển được đặt trước nơi đường giao nhau và có hiệu lực cấm tất cả các loại phương tiện giao thông đường bộ (cơ giới và thô sơ) rẽ trái và rẽ phải ở nơi đường giao nhau."
+  },
+  {
+    "image": "signP138",
+    "name": "P.138: Cấm đi thẳng và rẽ trái",
+    "description": "Biển được đặt trước nơi đường giao nhau và có hiệu lực cấm tất cả các loại phương tiện giao thông đường bộ (cơ giới và thô sơ) đi thẳng và rẽ trái ở nơi đường giao nhau."
+  },
+  {
+    "image": "signP139",
+    "name": "P.139: Cấm đi thẳng và rẽ phải",
+    "description": "Biển được đặt trước nơi đường giao nhau và có hiệu lực cấm tất cả các loại phương tiện giao thông đường bộ (cơ giới và thô sơ) đi thẳng và rẽ phải ở nơi đường giao nhau."
+  },
+  {
+    "image": "signP140",
+    "name": "P.140: Cấm xe công nông và các loại xe tương tự",
+    "description": "Biển báo đường cấm tất cả các loại xe công nông và các loại xe tương tự đi qua."
+  },
+  {
+    "image": "signS508a",
+    "name": "S.508a: Biển cấm theo giờ",
+    "description": "Khi cần báo hiệu cấm các loại phương tiện giao thông đường bộ theo giờ trong thành phố, thị xã phải đặt biển phụ số S508(a,b) dưới biển cấm và có chú thích bằng tiếng Việt, phụ đề tiếng Anh trong biển này."
+  },
+  {
+    "image": "signS508b",
+    "name": "S.508b: Biển cấm theo giờ",
+    "description": "Khi cần báo hiệu cấm các loại phương tiện giao thông đường bộ theo giờ trong thành phố, thị xã phải đặt biển phụ số S508(a,b) dưới biển cấm và có chú thích bằng tiếng Việt, phụ đề tiếng Anh trong biển này."
+  }
+]

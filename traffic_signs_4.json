@@ -1,0 +1,128 @@
+[
+  {
+    "image": "signI401",
+    "name": "I.401: Bắt đầu đường ưu tiên",
+    "description": "Biển chỉ dẫn các phương tiện trên trục đường chính được ưu tiên đi trước ở nơi đường giao nhau, các phương tiện từ đường nhánh ra phải dừng lại nhường đường cho phương tiện trên đường chính đi trước, trừ các xe được ưu tiên theo Luật Giao thông đường bộ."
+  },
+  {
+    "image": "signI402",
+    "image_url": "https://taplaixe.vn/assets/images/signs/signI402",
+    "name": "I.402: Hết đường ưu tiên",
+    "description": "Biển chỉ dẫn đã hết đoạn đường ưu tiên. Trên đoạn đường tiếp theo, các xe đi đúng với tốc độ quy định, qua nơi giao nhau ưu tiên bên phải."
+  },
+  {
+    "image": "signI405a",
+    "name": "I.405a: Đường cụt",
+    "description": "Biển chỉ dẫn đoạn đường cụt, cấm các phương tiện đi tiếp."
+  },
+  {
+    "image": "signI405b",
+    "name": "I.405b: Đường cụt",
+    "description": "Biển chỉ dẫn đoạn đường cụt, cấm các phương tiện đi tiếp."
+  },
+  {
+    "image": "signI405c",
+    "name": "I.405c: Đường cụt",
+    "description": "Biển chỉ dẫn đoạn đường cụt, cấm các phương tiện đi tiếp."
+  },
+  {
+    "image": "signI406",
+    "name": "I.406: Được ưu tiên qua đường hẹp",
+    "description": "Biển chỉ dẫn có quyền được ưu tiên đi trước trên đoạn đường hẹp khi gặp xe đi ngược chiều, trừ trường hợp trên hướng đi ngược chiều có phương tiện đã đi vào phạm vi đường hẹp thì xe đi theo chiều ưu tiên cũng phải nhường đường."
+  },
+  {
+    "image": "signI407a",
+    "name": "I.407a: Đường một chiều",
+    "description": "Chỉ cho phép các loại phương tiện giao thông đi vào theo chiều mũi tên chỉ, cấm quay đầu ngược lại (trừ các xe được quyền ưu tiên theo Luật Giao thông đường bộ)."
+  },
+  {
+    "image": "signI407b",
+    "name": "I.407b: Đường một chiều",
+    "description": "Chỉ cho phép các loại phương tiện giao thông đi vào theo chiều mũi tên chỉ, cấm quay đầu ngược lại (trừ các xe được quyền ưu tiên theo Luật Giao thông đường bộ)."
+  },
+  {
+    "image": "signI407c",
+    "name": "I.407c: Đường một chiều",
+    "description": "Chỉ cho phép các loại phương tiện giao thông đi vào theo chiều mũi tên chỉ, cấm quay đầu ngược lại (trừ các xe được quyền ưu tiên theo Luật Giao thông đường bộ)."
+  },
+  {
+    "image": "signI408",
+    "name": "I.408: Nơi đỗ xe",
+    "description": "Biển chỉ dẫn những nơi được phép đỗ xe, những bãi đỗ xe, bến xe v.v..."
+  },
+  {
+    "image": "signI408a",
+    "name": "I.408a: Nơi đỗ xe một phần trên hè phố",
+    "description": "Biển chỉ dẫn những nơi được phép đỗ xe một phần trên hè phố rộng, phải đặt biển số. Xe phải đổ từ 1⁄2 thân xe trở lên trên hè phố."
+  },
+  {
+    "image": "signI409",
+    "name": "I.409: Chỗ quay xe",
+    "description": "Biển chỉ dẫn vị trí được phép quay đầu xe kiểu chữ U. Biển không cấm rẽ trái."
+  },
+  {
+    "image": "signI410",
+    "name": "I.410: Khu vực quay xe",
+    "description": "Biển chỉ dẫn khu vực được phép quay đầu xe kiểu chữ U. Biển không cấm rẽ trái."
+  },
+  {
+    "image": "signI413a",
+    "name": "I.413a: Đường phía trước có làn dành cho xe khách",
+    "description": "Biển chỉ dẫn đường có làn đường dành riêng cho xe ô tô khách theo chiều ngược lại. Biển được đặt ở ngã ba, ngã tư đầu đường một chiều mà hướng ngược chiều có xe ô tô khách được phép chạy."
+  },
+  {
+    "image": "signI413b",
+    "name": "I.413b: Rẽ ra đường có làn dành cho xe khách",
+    "description": "Biển chỉ dẫn ở ngã ba, ngã tư rẽ phải hoặc rẽ trái là rẽ ra đường có làn đường dành cho xe ô tô khách."
+  },
+  {
+    "image": "signI413c",
+    "name": "I.413c: Rẽ ra đường có làn dành cho xe khách",
+    "description": "Biển chỉ dẫn ở ngã ba, ngã tư rẽ phải hoặc rẽ trái là rẽ ra đường có làn đường dành cho xe ô tô khách."
+  },
+  {
+    "image": "signI418",
+    "name": "I.418: Lối đi ở những chỗ cấm rẽ",
+    "description": "Biển chỉ dẫn lối đi ở những chỗ cấm rẽ."
+  },
+  {
+    "image": "signI423a",
+    "name": "I.423a: Đường dành cho người đi bộ sang ngang",
+    "description": "Biển chỉ dẫn đường người đi bộ sang ngang."
+  },
+  {
+    "image": "signI437",
+    "name": "I.437: Đường cao tốc",
+    "description": "Biển chỉ dẫn bắt đầu đường cao tốc, đặt biển số I.437 “Đường cao tốc”."
+  },
+  {
+    "image": "signI444",
+    "name": "I.444: Xe kéo moóc",
+    "description": "Biển này đặt trên nóc buồng lái của xe kéo moóc."
+  },
+  {
+    "image": "signI446",
+    "name": "I.446: Nơi đỗ xe dành cho người tàn tật",
+    "description": "Biển chỉ dẫn vị trí thiết bị chuyên dùng cho người tàn tật."
+  },
+  {
+    "image": "signI447a",
+    "name": "I.447a: Cầu vượt liên thông",
+    "description": "Biển được đặt trước khi vào cầu vượt. Biển chỉ dẫn tại cầu vượt liên thông xe có thể đi thẳng hoặc theo chỉ dẫn trên hình vẽ để rẽ trái hay rẽ phải."
+  },
+  {
+    "image": "signI447b",
+    "name": "I.447b: Cầu vượt liên thông",
+    "description": "Biển được đặt trước khi vào cầu vượt. Biển chỉ dẫn tại cầu vượt liên thông xe có thể đi thẳng hoặc theo chỉ dẫn trên hình vẽ để rẽ trái hay rẽ phải."
+  },
+  {
+    "image": "signI448",
+    "name": "I.448: Làn đường cứu nạn hay làn thoát xe khẩn cấp",
+    "description": "Biển chỉ dẫn gồm 3 cặp biển ở các cự ly 2 km, 1 km và 300 m nhằm chỉ dẫn cho ngƣời tham gia giao thông biết vị trí và khoảng cách có làn cứu nạn."
+  },
+  {
+    "image": "signI449",
+    "name": "I.449: Biển tên đường",
+    "description": "Biển báo tên đƣờng cho các tuyến đƣờng đối ngoại."
+  }
+]
